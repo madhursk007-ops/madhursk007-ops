@@ -121,7 +121,7 @@ Motichand Lengade Bharatesh Polytechnic, Belagavi · 2021–2024
 
 ## 🤝 Connect with me
 
-- **LinkedIn:** [Madhur S. Khadabadi](https://linkedin.com/in/madhur-s-khadabadi-7a82a3288)
+- **LinkedIn:** [Madhur S. Khadabadi](https://www.linkedin.com/in/madhur-khadabadi-81b9a63a8)
 - **Email:** [madhursk007@gmail.com](mailto:madhursk007@gmail.com)
 - **Portfolio:** [madhursk007-ops.github.io/madhur-portfolio](https://madhursk007-ops.github.io/madhur-portfolio/)
 - **CV:** [View my CV](https://madhursk007-ops.github.io/madhur-portfolio/CV.html)
