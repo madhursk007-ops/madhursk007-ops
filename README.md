@@ -90,11 +90,11 @@ A full-stack movie-discovery application using movie metadata from TMDB.
 
 ## 💼 Experience
 
-- **Full-Stack Development Intern — UILATECK Pvt. Ltd.**
+- **Full-Stack Development Intern — UILATECH LLP** (200 hours; 5 June–5 August 2023)
   - Experience with responsive web interfaces and frontend/backend integration.
   - Worked with database connectivity, API development, debugging, and testing.
 
-- **Cybersecurity Intern — Winsun Global Tech Pvt. Ltd.**
+- **Internship Trainee — Winsun Global Tech Pvt. Ltd.** (16 weeks / 640 hours; 1 January–24 April 2024)
   - Exposure to network security and vulnerability assessment.
   - Worked with risk analysis and security documentation.
 
